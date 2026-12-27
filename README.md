@@ -1,4 +1,4 @@
-# Hi, I'm mjk-sudo
+# Hi, I'm Muhammad Jawad Khan
 
 I study cyber security and build security tools, mostly for Windows: C and x64 assembly, C++, Java and PHP.
 

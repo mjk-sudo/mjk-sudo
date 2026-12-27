@@ -2,7 +2,7 @@
 
 I study cyber security and build security tools, mostly for Windows: C and x64 assembly, C++, Java and PHP.
 
-## Main project: [QuantumScan](https://github.com/mjk-sudo/QuantumScan)
+## Featured project: [QuantumScan](https://github.com/mjk-sudo/QuantumScan)
 
 A static scanner that finds public-key cryptography a quantum computer could break (RSA, DH, ECDH, ECDSA and others) inside compiled programs. It never runs the files it scans, and it shows the evidence and file offset behind every finding.
 
